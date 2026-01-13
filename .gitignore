@@ -1,0 +1,47 @@
+# Environment
+.env
+
+# User-specific config (use settings.yaml.example as template)
+config/settings.yaml
+
+# Design documents (internal use)
+design/
+
+# MiniMax docs/memos (not for publishing)
+minimax/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+
+# Models (large files)
+models/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Audio output
+*.wav
+*.mp3
+*.pcm
+output/
+
+
+# Local-only test script
+test_vb_cable.py

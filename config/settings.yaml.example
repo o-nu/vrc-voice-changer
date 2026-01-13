@@ -1,0 +1,56 @@
+# VRC Voice Changer - Configuration Example
+# Copy this file to settings.yaml and customize for your environment.
+
+# Audio I/O Settings
+audio:
+  # Input device (null = system default)
+  input_device: null
+  # Output device (VB-Audio Virtual Cable → VRChat)
+  output_device: "CABLE Input (VB-Audio Virtual Cable)"
+  # Monitor output for self-monitoring (null = disabled)
+  monitor_device: null
+  # Sampling rate
+  sample_rate: 16000
+  # Chunk duration (seconds)
+  chunk_duration: 0.5
+
+# STT (Speech-to-Text) Settings - Vosk
+stt:
+  # Model path (downloaded model directory)
+  model_path: "models/vosk-model-ja-0.22"
+  # Sampling rate
+  sample_rate: 16000
+
+# TTS (Text-to-Speech) Settings - MiniMax
+tts:
+  # Model: speech-2.6-turbo, speech-2.6-hd
+  model: "speech-2.6-turbo"
+  # Voice ID (choose from MiniMax available voices)
+  voice_id: "Japanese_ColdQueen"
+  # Speed (0.5 - 2.0)
+  speed: 1.0
+  # Volume (0.1 - 10.0)
+  volume: 1.0
+  # Pitch (-12 - 12)
+  pitch: 0
+  # Output format: pcm, mp3
+  format: "pcm"
+  # Sampling rate
+  sample_rate: 32000
+
+# Pipeline Settings
+pipeline:
+  # Silence threshold (0.0 - 1.0)
+  silence_threshold: 0.01
+  # Silence duration to end speech (seconds)
+  silence_duration: 0.5
+  # Minimum speech duration (seconds) - shorter speech is ignored
+  min_speech_duration: 0.3
+  # Maximum speech duration (seconds) - force processing if exceeded
+  max_speech_duration: 10.0
+
+# Logging Settings
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
